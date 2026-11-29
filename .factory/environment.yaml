@@ -1,0 +1,6 @@
+# Environment the Software Factory prepares for this repository (read at the base tip, trusted as declared).
+# The guest template already ships git, bash, curl, python3, docker and gh. Alpine v3.23 keeps only the current build of a package:
+# when an exact version here leaves the mirror, new preparations are refused until it is updated.
+# Documentation only: nothing beyond the template is needed.
+schemaVersion: 1
+apk: []
